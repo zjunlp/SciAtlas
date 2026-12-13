@@ -24,6 +24,16 @@
 
 ---
 
+<span id="news"></span>
+
+## 📢 动态
+
+- **[2026-12]** 独立版 SciAtlas DeepSeek Harness 插件源码仓库已在 [zjunlp/SciAtlas-dsh](https://github.com/zjunlp/SciAtlas-dsh) 发布。
+- **[2026-10]** 新增 `dsh-sciatlas` DeepSeek Harness 插件原型，提供 11 个科研工具；科研工作流不再依赖本地 embedding/reranker 模型。
+- **[2026-09]** 在 `data/` 下加入 SciAtlasEval release v2 数据集。
+
+---
+
 ## ✨ 项目概览
 
 你可以把 SciAtlas 理解成一张面向科研的“知识地图”。输入一个研究主题、一个 idea、一位作者，或一条论文线索，SciAtlas 会帮你检索相关文献、沿着知识图谱寻找证据，并把结果整理成易读报告和可复现的 JSON 产物。
@@ -66,6 +76,7 @@
 
 ## 📑 目录
 
+- [📢 动态](#news)
 - [✨ 项目概览](#-项目概览)
 - [🚀 快速开始](#-快速开始)
 - [🔑 API Token](#-api-token)
