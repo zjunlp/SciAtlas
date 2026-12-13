@@ -28,9 +28,9 @@
 
 ## 📢 动态
 
-- **[2026-12]** 独立版 SciAtlas DeepSeek Harness 插件源码仓库已在 [zjunlp/SciAtlas-dsh](https://github.com/zjunlp/SciAtlas-dsh) 发布。
-- **[2026-10]** 新增 `dsh-sciatlas` DeepSeek Harness 插件原型，提供 11 个科研工具；科研工作流不再依赖本地 embedding/reranker 模型。
-- **[2026-09]** 在 `data/` 下加入 SciAtlasEval release v2 数据集。
+- **[2026-12]** 🚀 独立版 SciAtlas DeepSeek Harness 插件源码仓库已在 [zjunlp/SciAtlas-dsh](https://github.com/zjunlp/SciAtlas-dsh) 发布。
+- **[2026-10]** 🧩 新增 `dsh-sciatlas` DeepSeek Harness 插件原型，提供 11 个科研工具；科研工作流不再依赖本地 embedding/reranker 模型。
+- **[2026-09]** 📊 在 `data/` 下加入 SciAtlasEval release v2 数据集。
 
 ---
 
