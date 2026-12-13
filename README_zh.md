@@ -38,6 +38,14 @@
 
 你可以把 SciAtlas 理解成一张面向科研的“知识地图”。输入一个研究主题、一个 idea、一位作者，或一条论文线索，SciAtlas 会帮你检索相关文献、沿着知识图谱寻找证据，并把结果整理成易读报告和可复现的 JSON 产物。
 
+<p align="center">
+  <video src="https://raw.githubusercontent.com/zjunlp/SciAtlas/main/imgs/SciAtlas-video.mp4" width="92%" controls playsinline preload="metadata"></video>
+</p>
+
+<p align="center">
+  <em>SciAtlas 宣传视频。如果内联播放器不可用，请<a href="https://github.com/zjunlp/SciAtlas/blob/main/imgs/SciAtlas-video.mp4">打开 MP4 文件</a>。</em>
+</p>
+
 这张图谱不只是论文列表。它把论文、作者、机构、期刊会议、关键词、引用关系，以及从 Domain 到 Topic 的四级学科体系连接起来。因此，SciAtlas 的检索不只是在匹配关键词，也可以顺着研究领域、概念、人物和论文之间的关系继续探索。
 
 本仓库提供的是面向用户的轻量级 **SciAtlas 客户端包**。新用户可以通过 `uv` 一键下载仓库并安装 CLI，也可以通过 `pip` 安装包；注册 API Token 后，就可以在本地运行文献检索和科研工作流。你无需自己部署 Neo4j、维护图数据库，也不用关心后端基础设施。
